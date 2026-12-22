@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LoanPrediction AI — Automated Loan Approval Prediction System
 
 A premium dark-themed **Streamlit** application for automated loan approval prediction powered by a pre-trained **Optimized XGBoost** classifier and fitted **Scikit-learn** preprocessing pipeline.
@@ -90,3 +91,6 @@ The saved artifact was originally serialized in Google Colab with **scikit-learn
 - Extracts and loads the embedded UBJSON `Model{...}` object via `Booster.load_model()` if `XGBoosterUnserializeFromBuffer` rejects the cross-OS buffer header.
 
 The `.pkl` file itself is never modified.
+=======
+# Loan_approval_prediction
+>>>>>>> da4272b8aa77b9fcf3109ef60f382aa18ff88d8c
